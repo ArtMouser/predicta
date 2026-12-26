@@ -1,0 +1,11 @@
+torch>=2.0.0
+# numpy 2.x is ABI-incompatible with torch builds compiled against numpy 1.x
+# ("RuntimeError: Numpy is not available" at inference time)
+numpy>=1.21.0,<2
+honeybee-core>=1.56.0
+honeybee-energy>=1.107.0
+ladybug-geometry>=1.52.0
+pythonnet>=3.0.0
+
+
+

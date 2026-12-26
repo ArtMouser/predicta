@@ -1,0 +1,8 @@
+#!/bin/bash
+#SBATCH --cpus-per-task=125
+#SBATCH --gpus-per-task=0
+#SBATCH --ntasks=1
+#SBATCH --qos=normal
+#SBATCH --exclude n305
+
+srun --container-image=<project folder>/ep-study_eui-ta.sqsh --container-mounts=<project folder>/EP-Simulations-EUI-TA:/EP-Simulations-EUI-TA python EP-Simulations-EUI-TA/run_subset.py

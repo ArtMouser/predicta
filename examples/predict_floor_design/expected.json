@@ -1,0 +1,17 @@
+{
+ "no_shades_no_context": {
+  "eui": 24.128,
+  "ta_room_mean": 72.9387,
+  "ta_area_weighted": 71.0138
+ },
+ "no_context": {
+  "eui": 23.6164,
+  "ta_room_mean": 72.9494,
+  "ta_area_weighted": 71.0219
+ },
+ "shades_and_context": {
+  "eui": 22.443,
+  "ta_room_mean": 64.9206,
+  "ta_area_weighted": 63.9824
+ }
+}

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <Version>1.0.14</Version>
+    <Title>Predicta</Title>
+    <Description>ML Prediction Plugin for Grasshopper</Description>
+    <Authors>Your Name</Authors>
+    <Platform>x64</Platform>
+    <OutputPath>bin\</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <TargetExt>.gha</TargetExt>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Grasshopper" Version="7.13.21348.13001" />
+    <PackageReference Include="pythonnet" Version="3.0.3" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Core" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="models\*.pth" />
+    <EmbeddedResource Include="python_backend\*.py" />
+    <EmbeddedResource Include="Icons\*.png" />
+  </ItemGroup>
+
+  <!-- Clean up old extracted resources before build (Development only) -->
+  <Target Name="CleanExtractedResources" BeforeTargets="BeforeBuild" Condition="'$(Configuration)' == 'Debug'">
+    <PropertyGroup>
+      <PredicaDataPath>$(APPDATA)\Predicta</PredicaDataPath>
+    </PropertyGroup>
+    <Message Text="Cleaning old extracted resources from $(PredicaDataPath)" Importance="high" />
+    <RemoveDir Directories="$(PredicaDataPath)\PythonBackend" Condition="Exists('$(PredicaDataPath)\PythonBackend')" />
+    <RemoveDir Directories="$(PredicaDataPath)\Models" Condition="Exists('$(PredicaDataPath)\Models')" />
+    <Message Text="✓ Old extracted resources cleaned" Importance="high" />
+  </Target>
+
+  <!-- Copy to Grasshopper Libraries folder after build -->
+  <Target Name="PostBuild" AfterTargets="PostBuildEvent">
+    <ItemGroup>
+      <FilesToCopy Include="$(TargetPath)" />
+      <FilesToCopy Include="$(TargetDir)Python.Runtime.dll" />
+      <FilesToCopy Include="$(TargetDir)Newtonsoft.Json.dll" />
+    </ItemGroup>
+    <Copy SourceFiles="@(FilesToCopy)" DestinationFolder="$(APPDATA)\Grasshopper\Libraries\" SkipUnchangedFiles="true" />
+    <Message Text="Copied plugin and dependencies to Grasshopper Libraries" Importance="high" />
+  </Target>
+</Project>
+

@@ -1,0 +1,17 @@
+name: predicta
+channels:
+  - pytorch
+  - conda-forge
+dependencies:
+  - python=3.9
+  - pytorch-cpu=2.0.0
+  - numpy
+  - pip
+  - pip:
+    - pythonnet
+    - honeybee-core
+    - honeybee-energy
+    - ladybug-geometry
+
+
+

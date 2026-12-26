@@ -1,0 +1,42 @@
+# To be completed before publication: fields marked TODO.
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below, together with the dataset and the paper."
+abstract: >-
+  Predicta predicts the energy use intensity and the thermal autonomy of the rooms of a residential building model with a
+  zone-based surrogate model. It was developed by Artem Verkhovskiy as part of his doctoral research at the Technion – Israel
+  Institute of Technology, supervised by Abraham Yezioro and Isaac Guedi Capeluto.
+type: software
+title: "Predicta: a Grasshopper plugin for the prediction of building performance with a zone-based surrogate model"
+version: "1.0.14"
+date-released: "2027-01-01"   # TODO: date of the release
+authors:
+  - family-names: Verkhovskiy
+    given-names: Artem
+    affiliation: "Faculty of Architecture and Town Planning, Technion – Israel Institute of Technology"
+    orcid: "https://orcid.org/0009-0005-0846-3565"
+license: AGPL-3.0-only
+repository-code: "https://github.com/ArtMouser/predicta"
+# doi: 10.5281/zenodo.TODO                            # TODO: DOI of the software release
+keywords:
+  - building performance optimization
+  - surrogate model
+  - energy use intensity
+  - thermal autonomy
+  - Grasshopper
+references:
+  - type: dataset
+    title: "Simulated thermal zones for a zone-based cross-project surrogate model"   # TODO: title of the dataset record
+    authors:
+      - family-names: Verkhovskiy
+        given-names: Artem
+        orcid: "https://orcid.org/0009-0005-0846-3565"
+    # doi: 10.5281/zenodo.TODO                        # TODO: DOI of the dataset
+    year: 2027                                        # TODO
+# After the paper is published, add:
+# preferred-citation:
+#   type: article
+#   title: "..."
+#   authors: [...]
+#   journal: "..."
+#   year: ...
+#   doi: ...

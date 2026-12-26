@@ -1,0 +1,7 @@
+Building,Test,Prediction-driven (h:mm:ss),Simulation-driven (h:mm:ss),Ratio
+Floor test building,"No shades, no context",1:16:41,13:41:09,10.7
+Floor test building,No context,2:18:36,15:18:54,6.6
+Floor test building,Shades and context,4:38:33,19:24:24,4.2
+Eder 11,"No shades, no context",5:33:34,83:35:10,15.0
+Eder 11,No context,19:45:34,103:55:58,5.3
+Eder 11,Shades and context,25:32:16,260:18:06,10.2

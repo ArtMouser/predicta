@@ -1,0 +1,3 @@
+Case,Rooms,EUI mean abs. deviation (%),EUI max abs. deviation (%),TA mean abs. deviation (pp),TA max abs. deviation (pp),Rooms within 2 % EUI
+Floor test building,10,0.492591752576112,2.181224457871363,0.7180399999999978,2.1802999999999955,9
+Eder 11 (analyzed design),21,0.2503495471288186,3.271156565363086,0.4876190476190472,1.9063999999999977,20

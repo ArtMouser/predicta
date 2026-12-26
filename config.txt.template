@@ -1,0 +1,73 @@
+# Predicta Configuration File
+# Copy this file to %APPDATA%\Predicta\config.txt and configure as needed
+#
+# =============================================================================
+# LOGGING CONFIGURATION
+# =============================================================================
+# 
+# LOG_LEVEL options:
+#   - Trace:   Everything (very verbose, for deep debugging)
+#   - Debug:   Development details (recommended for development)
+#   - Info:    Important operations only (recommended for production)
+#   - Warning: Only warnings and errors
+#   - Error:   Only errors
+#   - None:    No logging
+#
+# Default: Info (production) or Debug (development builds)
+
+LOG_LEVEL=Info
+
+# Optional: Enable file logging (useful for debugging)
+# Uncomment and set path to enable
+# LOG_FILE=C:\Users\YourName\AppData\Local\Predicta\predicta.log
+
+# =============================================================================
+# PYTHON CONFIGURATION
+# =============================================================================
+#
+# Path to Python DLL (python39.dll)
+# The plugin will automatically search common Conda/Miniconda locations
+# Only set this if you have a custom Python installation
+
+# PYTHON_DLL=C:\Users\YourName\miniconda3\envs\predicta\python39.dll
+
+# Or use environment variable instead:
+# Set PREDICTA_PYTHON environment variable to point to python39.dll
+
+# =============================================================================
+# ENVIRONMENT SELF-REPAIR
+# =============================================================================
+#
+# At startup Predicta smoke-tests the Python environment (a real
+# torch<->numpy round trip). If it detects a known-fixable problem, such as
+# NumPy 2.x installed alongside a PyTorch build compiled against NumPy 1.x
+# ("RuntimeError: Numpy is not available"), it automatically repairs it by
+# running:  python -m pip install "numpy>=1.24,<2"
+#
+# Set to false to disable automatic repair (Predicta will then fail at
+# startup with instructions for fixing the environment manually).
+
+# AUTO_REPAIR=true
+
+# =============================================================================
+# PERFORMANCE CONFIGURATION
+# =============================================================================
+#
+# GPU acceleration is automatically detected
+# If you have CUDA-capable GPU and PyTorch with CUDA, it will be used automatically
+#
+# No configuration needed!
+
+# =============================================================================
+# NOTES
+# =============================================================================
+#
+# - Lines starting with # are comments
+# - Configuration changes take effect after restarting Rhino/Grasshopper
+# - For production use, set LOG_LEVEL=Info or LOG_LEVEL=Warning
+# - For development, use LOG_LEVEL=Debug or LOG_LEVEL=Trace
+# - File logging can impact performance slightly, disable in production
+#
+
+
+
