@@ -96,8 +96,8 @@ the prediction of one design of the floor test building, and the measures report
 
 ## How to cite
 
-- Software: Verkhovskiy, A. Predicta, version 1.0.14 [software]. https://github.com/ArtMouser/predicta. The DOI of a
-  release is given on its release page.
+- Software: Verkhovskiy, A. Predicta: a Grasshopper plugin for the prediction of building performance with a zone-based
+  surrogate model, version 1.0.14 [software]. Zenodo. https://doi.org/10.5281/zenodo.25669229
 - Dataset: Verkhovskiy, A. Simulated thermal zones for a zone-based cross-project surrogate model, version 1.0 [dataset].
   Zenodo. https://doi.org/10.5281/zenodo.25668994
 - Paper: its reference will be added here when it is published.

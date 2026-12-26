@@ -15,6 +15,7 @@ authors:
     orcid: "https://orcid.org/0009-0005-0846-3565"
 license: AGPL-3.0-only
 repository-code: "https://github.com/ArtMouser/predicta"
+doi: 10.5281/zenodo.25669229
 keywords:
   - building performance optimization
   - surrogate model
