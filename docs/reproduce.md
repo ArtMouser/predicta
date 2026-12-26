@@ -5,7 +5,7 @@ honeybee-energy and ladybug-geometry (`python_backend/requirements.txt`); the th
 
 ## 1. Test accuracy of the 180 sub-models
 
-Download the 15 archives of the dataset (`[DOI of the dataset]`) into one folder and run
+Download the 15 archives of the dataset (https://doi.org/10.5281/zenodo.25668994) into one folder and run
 
 ```
 python examples/evaluate_submodels.py <folder with the archives> accuracy.csv

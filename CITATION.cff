@@ -25,12 +25,12 @@ keywords:
   - Grasshopper
 references:
   - type: dataset
-    title: "Simulated thermal zones for a zone-based cross-project surrogate model"   # TODO: title of the dataset record
+    title: "Simulated thermal zones for a zone-based cross-project surrogate model"
     authors:
       - family-names: Verkhovskiy
         given-names: Artem
         orcid: "https://orcid.org/0009-0005-0846-3565"
-    # doi: 10.5281/zenodo.TODO                        # TODO: DOI of the dataset
+    doi: 10.5281/zenodo.25668994
     year: 2027                                        # TODO
 # After the paper is published, add:
 # preferred-citation:

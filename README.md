@@ -53,7 +53,7 @@ A building in another climate or of another type needs a new dataset and new sub
 | `examples/` | a test of the sub-models on the dataset, and a prediction of one building design without Rhino |
 | `docs/` | documentation |
 
-The dataset of 10,422,192 simulated zones is deposited separately: `[DOI of the dataset]`.
+The dataset of 10,422,192 simulated zones is deposited separately: https://doi.org/10.5281/zenodo.25668994.
 
 ## Installation
 

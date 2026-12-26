@@ -1,7 +1,7 @@
 # The dataset
 
 The dataset holds 10,422,192 simulated thermal zones. Each row is one zone of the zone model (`zone-model.md`) with its
-inputs and its simulated outputs. The dataset is deposited separately from this repository: `[DOI of the dataset]`.
+inputs and its simulated outputs. The dataset is deposited separately from this repository: https://doi.org/10.5281/zenodo.25668994.
 
 ## Subsets
 
