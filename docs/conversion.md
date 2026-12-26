@@ -5,7 +5,7 @@ plan shape, several windows on one wall, balconies drawn as they are and neighbo
 every room of such a model into the inputs of its sub-model, for every candidate design of an optimization and without
 intervention. It is implemented in `python_backend/m2dc.py`.
 
-This document gives the algorithm in brief. The full description is in the paper `[reference]`, and the ten geometric
+This document gives the algorithm in brief. The full description is in the paper named in `README.md`, and the ten geometric
 steps of the simplification were published with the preceding study:
 
 > Verkhovskiy, A., Yezioro, A., Capeluto, I. G. (2023). Exploring cross-project building performance prediction:

@@ -5,9 +5,8 @@ rooms of a residential building model. It replaces the building performance simu
 optimization: every candidate design is evaluated by a zone-based surrogate model, without simulating the building and
 without retraining the model for the project.
 
-The plugin, the surrogate model and their validation on two residential buildings are described in
-
-> `[reference of the paper, to be added when it is published]`
+The plugin, the surrogate model and their validation on two residential buildings are described in a paper by
+A. Verkhovskiy, A. Yezioro and I. G. Capeluto. Its reference will be added here when it is published.
 
 This repository holds version 1.0.14, the version with which the results of that study were produced.
 
@@ -97,8 +96,13 @@ the prediction of one design of the floor test building, and the measures report
 
 ## How to cite
 
-`[to be completed with the DOIs: the paper; this software, version 1.0.14; the dataset]`. The file `CITATION.cff` holds
-the same information in machine-readable form.
+- Software: Verkhovskiy, A. Predicta, version 1.0.14 [software]. https://github.com/ArtMouser/predicta. The DOI of a
+  release is given on its release page.
+- Dataset: Verkhovskiy, A. Simulated thermal zones for a zone-based cross-project surrogate model, version 1.0 [dataset].
+  Zenodo. https://doi.org/10.5281/zenodo.25668994
+- Paper: its reference will be added here when it is published.
+
+The file `CITATION.cff` holds the same information in machine-readable form.
 
 ## Acknowledgment
 
